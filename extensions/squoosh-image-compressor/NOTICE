@@ -1,0 +1,18 @@
+This extension includes vendored runtime files derived from the following projects:
+
+1. GoogleChromeLabs/squoosh
+   Source: https://github.com/GoogleChromeLabs/squoosh
+   License: Apache-2.0
+
+   The local runtime under `assets/squoosh-runtime/node_modules/@squoosh/lib/`
+   is derived from Squoosh and remains subject to the Apache-2.0 license.
+   See `licenses/Apache-2.0-squoosh.txt`.
+
+2. web-streams-polyfill
+   Source: https://github.com/MattiasBuelens/web-streams-polyfill
+   License: MIT
+
+   The vendored runtime under
+   `assets/squoosh-runtime/node_modules/web-streams-polyfill/`
+   includes code distributed under the MIT license.
+   See `licenses/MIT-web-streams-polyfill.txt`.
